@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="50" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg">
+    <!-- Fond du logo -->
+    <rect width="200" height="50" fill="none"/>
+    
+    <!-- Texte GuindoFood -->
+    <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" 
+          fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="bold">
+        Guindo<tspan fill="#FFD700">Food</tspan>
+    </text>
+    
+    <!-- Icône de fourchette stylisée -->
+    <path d="M30 10 L25 40 L35 40 L30 10" 
+          fill="#FFD700" stroke="#ffffff" stroke-width="2"/>
+    
+    <!-- Détails décoratifs -->
+    <circle cx="30" cy="15" r="3" fill="#ffffff"/>
+    <circle cx="30" cy="35" r="2" fill="#ffffff"/>
+</svg>

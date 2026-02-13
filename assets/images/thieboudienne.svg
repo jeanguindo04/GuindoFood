@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <!-- Assiette -->
+    <circle cx="200" cy="200" r="180" fill="#f5f5f5"/>
+    <circle cx="200" cy="200" r="170" fill="#fff"/>
+    
+    <!-- Riz -->
+    <g transform="translate(100,100)">
+        <path d="M50,50 Q100,0 150,50 Q200,100 150,150 Q100,200 50,150 Q0,100 50,50" fill="#f9e4b7"/>
+        <circle cx="80" cy="80" r="5" fill="#f6d088"/>
+        <circle cx="100" cy="100" r="5" fill="#f6d088"/>
+        <circle cx="120" cy="90" r="5" fill="#f6d088"/>
+    </g>
+    
+    <!-- Poisson -->
+    <path d="M150,150 Q200,130 250,150 Q300,170 250,190 Q200,210 150,190 Q100,170 150,150" fill="#ffa07a"/>
+    
+    <!-- Légumes -->
+    <circle cx="160" cy="160" r="15" fill="#90ee90"/>
+    <circle cx="240" cy="160" r="15" fill="#ff6b6b"/>
+    <circle cx="200" cy="240" r="15" fill="#ffa500"/>
+    
+    <!-- Sauce -->
+    <path d="M140,140 Q200,120 260,140" stroke="#ff6347" stroke-width="8" fill="none"/>
+    <path d="M140,260 Q200,280 260,260" stroke="#ff6347" stroke-width="8" fill="none"/>
+</svg>

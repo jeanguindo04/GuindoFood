@@ -1,0 +1,139 @@
+/* Styles pour le reçu imprimable */
+@media print {
+    /* Cacher les éléments qui ne doivent pas être imprimés */
+    .sidebar, 
+    .header, 
+    .btn, 
+    .no-print,
+    .modal,
+    .navbar,
+    footer {
+        display: none !important;
+    }
+    
+    /* Style du reçu */
+    .receipt-container {
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+    }
+    
+    .receipt-header {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    .receipt-logo {
+        max-width: 150px;
+        margin-bottom: 10px;
+    }
+    
+    .receipt-title {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    
+    .receipt-subtitle {
+        font-size: 14px;
+        color: #666;
+        margin-bottom: 20px;
+    }
+    
+    .receipt-info {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 1px dashed #ccc;
+    }
+    
+    .receipt-info-section {
+        width: 48%;
+    }
+    
+    .receipt-info-title {
+        font-weight: bold;
+        margin-bottom: 5px;
+        font-size: 16px;
+    }
+    
+    .receipt-info-item {
+        margin-bottom: 5px;
+        font-size: 14px;
+    }
+    
+    .receipt-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+    }
+    
+    .receipt-table th {
+        background-color: #f2f2f2;
+        padding: 8px;
+        text-align: left;
+        font-weight: bold;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .receipt-table td {
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .receipt-table .text-end {
+        text-align: right;
+    }
+    
+    .receipt-total {
+        text-align: right;
+        font-weight: bold;
+        font-size: 16px;
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #ddd;
+    }
+    
+    .receipt-footer {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 14px;
+        color: #666;
+    }
+    
+    /* Cacher l'image du produit dans le reçu */
+    .product-img {
+        display: none;
+    }
+    
+    /* Ajuster la largeur des colonnes */
+    .receipt-table .col-product {
+        width: 40%;
+    }
+    
+    .receipt-table .col-price,
+    .receipt-table .col-qty,
+    .receipt-table .col-subtotal {
+        width: 20%;
+    }
+}
+
+/* Style pour le bouton d'impression */
+.print-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.print-button i {
+    margin-right: 8px;
+}

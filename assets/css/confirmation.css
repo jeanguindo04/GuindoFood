@@ -1,0 +1,118 @@
+.confirmation-container {
+    max-width: 800px;
+    margin: 100px auto 50px;
+    padding: 0 20px;
+}
+
+.confirmation-card {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.success-icon {
+    font-size: 5rem;
+    color: #2ecc71;
+    margin-bottom: 2rem;
+    animation: scaleIn 0.5s ease;
+}
+
+.confirmation-card h1 {
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.order-number {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    font-size: 1.1em;
+}
+
+.order-number strong {
+    color: var(--primary-red);
+    font-size: 1.2em;
+}
+
+.confirmation-message {
+    color: var(--text-dark);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.estimated-time {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    background: var(--background-light);
+    border-radius: 50px;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+}
+
+.confirmation-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.continue-shopping {
+    background: var(--primary-red);
+    color: white;
+}
+
+.continue-shopping:hover {
+    background: #ff3547;
+    transform: translateY(-2px);
+}
+
+.view-order {
+    background: var(--background-light);
+    color: var(--text-dark);
+}
+
+.view-order:hover {
+    background: #e9ecef;
+    transform: translateY(-2px);
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .confirmation-card {
+        padding: 2rem;
+    }
+    
+    .confirmation-actions {
+        flex-direction: column;
+    }
+    
+    .action-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

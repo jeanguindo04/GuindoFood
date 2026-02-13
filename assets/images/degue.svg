@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+    <!-- Fond du plat -->
+    <rect width="400" height="300" fill="#FFF8DC"/>
+    
+    <!-- Bol -->
+    <path d="M150 100q100 -20 100 100q-100 20 -100 -100" fill="#ffffff" stroke="#D70000" stroke-width="3"/>
+    <ellipse cx="200" cy="200" rx="75" ry="30" fill="#ffffff" stroke="#D70000" stroke-width="3"/>
+    
+    <!-- Dégué -->
+    <ellipse cx="200" cy="180" rx="60" ry="25" fill="#FFF5E6"/>
+    
+    <!-- Yaourt -->
+    <path d="M160 170q40 -10 80 0q-40 10 -80 0" fill="#FFFFFF" opacity="0.8"/>
+    
+    <!-- Fruits -->
+    <circle cx="180" cy="160" r="8" fill="#FF0000"/>
+    <circle cx="220" cy="160" r="8" fill="#FFD700"/>
+    <circle cx="200" cy="150" r="8" fill="#800080"/>
+</svg>
